@@ -76,3 +76,7 @@ Le dépôt source ClikoSpido-Website publie désormais la section française « 
 ZAPIKI est désormais disponible en production sur Google Play (`com.zapiki.tv`). Les onze accueils du site ZAPIKI annoncent la disponibilité immédiate, remplacent les appels à l'action de lancement par des liens directs Google Play, et indiquent `https://schema.org/InStock` dans leurs données structurées. La page `/zapiki/download/` privilégie le Play Store tout en conservant les trois APK officiels pour les appareils compatibles sans Play Store. Les textes commerciaux et légaux traduits ont été corrigés.
 
 L'accueil central présente maintenant un lien de téléchargement Google Play pour chacune des trois applications publiées : Stopododo, ClikoSpido Launcher et ZAPIKI. Ce commit sur `main` déclenche la publication du domaine unifié et la récupération de la dernière branche `main` de chaque dépôt `*-Website`.
+
+## Synchronisation des APK ZAPIKI — 1er décembre 2026
+
+La page `/zapiki/download/` du dépôt `Zapiki-Website` (commit `97a97b025bf19b0f47cbf64eec4dd4df838a60da`) référence désormais les trois APK officiels de la release `v1.0.0.2` dans `kama54/Zapiki-Downloads`, avec les tailles et empreintes SHA-256 actualisées et les libellés de version dans les dix langues. Ce commit déclenche le redéploiement du domaine unifié afin de remplacer les liens 1.0.0.1 encore servis par le site central.
